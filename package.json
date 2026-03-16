@@ -1,0 +1,17 @@
+{
+  "name": "ffmpeg-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker with FFmpeg container for video processing",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@cloudflare/containers": "^1.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+name = "ffmpeg-worker"
+main = "src/index.js"
+compatibility_date = "2024-06-30"
+
+[env.production]
+name = "ffmpeg-worker"
+
+[[env.production.durable_objects.bindings]]
+name = "FFMPEG_CONTAINER"
+class_name = "FFmpegContainer"
+
+[[containers]]
+class_name = "FFmpegContainer"
+image = "./Dockerfile"
+name = "ffmpeg-container"
+instances = 3
